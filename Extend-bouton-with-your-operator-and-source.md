@@ -5,12 +5,12 @@ Bouton.js provides a basic set of operators and sources. You can easily extend i
 
 Operator and source are just functions, who returns a **Node** instance.
 
-**operator signature in flowtype*:
+*operator signature in flowtype*:
 
 ```javascript
 function operator(...args) => Node
 ```
-**source signature**
+*source signature in flowtype*:
 ```javascript
 function source(...args) => Node
 ```
