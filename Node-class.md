@@ -86,13 +86,13 @@ Check if an signal represents an END of stream
 
 Throw an object to represent the error.
 
-When node throws an error in **onReceive()**, it will pass the error and the signal to **throwError(error, signal). The returned value will be put back to the stream.
+When node throws an error in **onReceive()**, it will pass the error and the signal to **throwError(error, signal). You can call **this.send()** to put an error to stream, or directly throw it to stop the stream.
 
 **-error**: [Error] - the error 
 
 **-signal**: [any] - the signal who cause this error
 
-**-return**: [any] - the object to represent this error
+**-return**: current node
 
 ## observeSignal(signal)
 
