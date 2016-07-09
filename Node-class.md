@@ -143,3 +143,24 @@ observe an command
 
 **-return**: current node
 
+# Utils
+
+## invokeSignalObservers(signal, when, ...data)
+
+invoke all signal observers
+
+**-signal**: [any] - the current signal
+
+**-when**: [string] - a string to indicate when the observer is invoked. For example, "send" indicates the observer is called when the signal is sent by node
+
+**-data**: [...] - optional, any data you want to pass to the observer
+
+## invokeCommandObservers(cmd, when, ...data)
+
+invoke all command observers
+
+**-command**: [any] - the current command
+
+**-when**: [string] - a string to indicate when the observer is invoked. For example, "request" indicates the observer is called when the cmd is requested by node
+
+**-data**: [...] - optional, any data you want to pass to the observer
