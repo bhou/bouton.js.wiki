@@ -94,13 +94,11 @@ When node throws an error in **onReceive()**, it will pass the error and the sig
 
 **-return**: current node
 
-## observeSignal(signal, node)
+## observeSignal(observer)
 
 observe an signal
 
-**-signal**: [any] - the signal 
-
-**-node**: [Node] - the current node who send the signal
+**-observer**: [function] - observer function
 
 **-return**: current node
 
@@ -133,13 +131,11 @@ Make a request to upstream
 
 **-return**: current node
 
-## observeCommand(cmd, node)
+## observeCommand(observer)
 
-observe an command
+observe a command
 
-**-cmd**: [any] - the command
-
-**-node**: [Node] - the current node who request the cmd
+**-observer**: [function] - observer function
 
 **-return**: current node
 
