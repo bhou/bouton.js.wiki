@@ -94,9 +94,9 @@ When node throws an error in **onReceive()**, it will pass the error and the sig
 
 **-return**: current node
 
-## observeSignal(observer)
+## observe(observer)
 
-observe an signal
+observe the node
 
 **-observer**: [function] - observer function
 
@@ -131,32 +131,13 @@ Make a request to upstream
 
 **-return**: current node
 
-## observeCommand(observer)
-
-observe a command
-
-**-observer**: [function] - observer function
-
-**-return**: current node
-
 # Utils
 
-## invokeSignalObservers(signal, when, ...data)
+## invokeObservers(when, ...data)
 
-invoke all signal observers
-
-**-signal**: [any] - the current signal
+invoke all observers
 
 **-when**: [string] - a string to indicate when the observer is invoked. For example, "send" indicates the observer is called when the signal is sent by node
 
 **-data**: [...] - optional, any data you want to pass to the observer
 
-## invokeCommandObservers(cmd, when, ...data)
-
-invoke all command observers
-
-**-command**: [any] - the current command
-
-**-when**: [string] - a string to indicate when the observer is invoked. For example, "request" indicates the observer is called when the cmd is requested by node
-
-**-data**: [...] - optional, any data you want to pass to the observer
